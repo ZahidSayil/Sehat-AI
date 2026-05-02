@@ -1,0 +1,11 @@
+{
+  "name": "sehat-ui",
+  "private": true,
+  "description": "Root scripts delegate to mobile/ (Expo app). Run `npm start` from repo root, or `cd mobile && npx expo start`.",
+  "scripts": {
+    "start": "npm --prefix mobile run start",
+    "start:clear": "npm --prefix mobile run start:clear",
+    "android": "npm --prefix mobile run android",
+    "ios": "npm --prefix mobile run ios"
+  }
+}

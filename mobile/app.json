@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Sehat AI",
+    "slug": "sehat-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "backgroundColor": "#0F6E56"
+    },
+    "ios": {
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F6E56"
+      },
+      "package": "com.sehatai.app",
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      "expo-location",
+      "expo-av"
+    ]
+  }
+}

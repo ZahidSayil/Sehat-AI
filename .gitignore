@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.db
+
+# Node / Expo
+mobile/.env
+.env.local
+node_modules/
+.expo/
+dist/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
